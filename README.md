@@ -133,14 +133,14 @@ Aggregated financial news with category filtering, upcoming earnings calendar (Q
 ┌─────────────────────────────────────────────────────────┐
 │                                                         │
 │   BLOODY CRIMSON (#dc143c) — The sole accent color      │
-│   on a warm dark charcoal canvas (#111111)               │
+│   on a warm dark charcoal canvas (#111111)              │
 │                                                         │
-│   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ Brand & Focus Elements               │
+│   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ Brand & Focus Elements                │
 │   ░░░░░░░░░░░░░░░ Charcoal Background Layers            │
 │   ●●●●●●●●●●●●●●● Semantic — Green/Red for Gains/Loss   │
 │                                                         │
-│   Inspired by: Bloomberg Terminal × Perplexity AI        │
-│                × TradingView × Screener.in               │
+│   Inspired by: Bloomberg Terminal × Perplexity AI       │
+│                × TradingView × Screener.in              │
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 ```
