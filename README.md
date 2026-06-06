@@ -310,10 +310,6 @@ Unauthorized use, copying, or distribution is strictly prohibited.
 ---
 
 <p align="center">
-  <strong>Built with 🔴 by InvestIQ</strong>
-</p>
-
-<p align="center">
   <em>Claude + Bloomberg Intelligence = Something Big</em>
 </p>
 
