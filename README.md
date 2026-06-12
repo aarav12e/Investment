@@ -295,7 +295,3 @@ The platform is designed for easy API integration. Replace mock data with real A
 This project is **proprietary software**. All rights reserved. See [LICENSE](LICENSE) for details.  
 Unauthorized use, copying, or distribution is strictly prohibited.
 
-
-<p align="center">
-  <sub>If this project helped you, consider giving it a ⭐</sub>
-</p>
